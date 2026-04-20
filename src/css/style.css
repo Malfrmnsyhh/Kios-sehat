@@ -1,0 +1,98 @@
+:root {
+  --primary: #2e7d32;
+  --primary-soft: #e8f5e9;
+  --text-dark: #1c1c1c;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-dark);
+}
+
+.navbar {
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.8) !important;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+h1 {
+  animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  transition: all 0.3s ease;
+  border-radius: 16px !important;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.featured-products .card-img-top {
+  height: 220px;
+  object-fit: contain;
+}
+
+@media (max-width: 576px) {
+  .featured-products .card-img-top {
+    height: 180px;
+  }
+}
+
+.btn-success {
+  background-color: var(--primary);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #256c2a;
+  transform: scale(1.05);
+}
+
+section {
+  position: relative;
+}
+
+section::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--primary);
+  margin: 30px auto 0;
+  border-radius: 2px;
+}
+
+.featured-products .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.featured-products .card-body a.btn {
+  margin-top: auto;
+}
+
+img {
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
