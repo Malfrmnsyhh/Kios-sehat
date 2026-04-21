@@ -48,7 +48,7 @@ Project ini dibuat sebagai **Ujian Tengah Semester (UTS)** dengan fitur CRUD dan
 * Login admin (URL terpisah: `/admin/login.php`)
 * Kelola produk (**CRUD** — tambah, lihat, edit, hapus)
 * Kelola pesanan masuk
-* Update status pesanan: `pending` → `diproses` → `selesai`
+* Update status pesanan: `Menunggu` → `diproses` → `selesai`
 * Hapus pesanan
 
 ---
